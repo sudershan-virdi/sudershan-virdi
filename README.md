@@ -5,4 +5,4 @@ automate evidence collection and access reviews with scripts and APIs.
 
 - SOC 2 Type 1 + three Type 2s at HPE (GreenLake), SOC 2 from scratch at LTC Global
 - Background: Oracle DBA and site reliability, now applied to GRC automation
-- LinkedIn: https://www.linkedin.com/in/sudershanvirdi/
+- [LinkedIn](https://www.linkedin.com/in/sudershanvirdi/)
